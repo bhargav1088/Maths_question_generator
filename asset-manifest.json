@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bhargav1088/Maths_question_generator.git/static/css/main.73562657.css",
+    "main.js": "/bhargav1088/Maths_question_generator.git/static/js/main.6c346ab3.js",
+    "index.html": "/bhargav1088/Maths_question_generator.git/index.html",
+    "main.73562657.css.map": "/bhargav1088/Maths_question_generator.git/static/css/main.73562657.css.map",
+    "main.6c346ab3.js.map": "/bhargav1088/Maths_question_generator.git/static/js/main.6c346ab3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.73562657.css",
+    "static/js/main.6c346ab3.js"
+  ]
+}
