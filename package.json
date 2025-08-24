@@ -1,9 +1,13 @@
 {
+"homepage": "https://github.com/bhargav1088/Maths_question_generator.git",
+
   "name": "maths-question-generator",
   "version": "1.0.0",
   "description": "Primary School Maths Question Paper Generator",
   "main": "src/App.js",
   "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
@@ -25,5 +29,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
